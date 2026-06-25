@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blakus World</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #040010;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      font-family: monospace;
+    }
+    h1 {
+      color: #cc44ff;
+      font-size: 2rem;
+      letter-spacing: 0.35em;
+      margin-bottom: 12px;
+      text-shadow: 0 0 28px rgba(204,68,255,0.45);
+    }
+    canvas {
+      border: 2px solid #2a1a3a;
+      display: block;
+      box-shadow: 0 0 40px rgba(204,68,255,0.12);
+    }
+    p {
+      color: #4a2a5a;
+      margin-top: 10px;
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+    }
+    .back {
+      margin-top: 16px;
+      color: #3a1a4a;
+      font-size: 0.65rem;
+      letter-spacing: 0.2em;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: color 0.15s;
+    }
+    .back:hover { color: #cc44ff; }
+  </style>
+</head>
+<body>
+  <h1>BLAKUS WORLD</h1>
+  <canvas id="game"></canvas>
+  <p>ARROWS / WASD move &nbsp;·&nbsp; SPACE / W jump &nbsp;·&nbsp; Z / SHIFT run &nbsp;·&nbsp; P pause &nbsp;·&nbsp; M menu</p>
+  <a class="back" href="../index.html">← back to hub</a>
+
+  <script src="src/input.js"></script>
+  <script src="src/camera.js"></script>
+  <script src="src/tile.js"></script>
+  <script src="src/coin.js"></script>
+  <script src="src/enemy.js"></script>
+  <script src="src/powerup.js"></script>
+  <script src="src/flag.js"></script>
+  <script src="src/player.js"></script>
+  <script src="src/level.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>
